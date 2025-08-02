@@ -1,0 +1,23 @@
+{
+  "name": "pw_yajsc_project",
+  "version": "1.0.0",
+  "description": "test",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OksanaGryshyna27/PW_yajsc_project.git"
+  },
+  "author": "Oksana Gryshyna",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/OksanaGryshyna27/PW_yajsc_project/issues"
+  },
+  "homepage": "https://github.com/OksanaGryshyna27/PW_yajsc_project#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.54.1",
+    "@types/node": "^24.1.0"
+  }
+}
